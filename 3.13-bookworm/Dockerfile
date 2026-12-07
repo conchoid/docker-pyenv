@@ -1,5 +1,5 @@
 # Docker Hub: conchoid/docker-pyenv:v2.8.7-3-3.13.16-bookworm
-# Multi-architecture image (linux/amd64, linux/arm64). Build with buildx, see README.md.
+# Multi-architecture image (linux/amd64, linux/arm64). Build with BuildKit, see README.md.
 ARG TARGETARCH
 
 # conchoid/debian publishes per-architecture tags; select the one matching the target platform.
